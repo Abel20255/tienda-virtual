@@ -1,0 +1,36 @@
+<section class="page-header">
+    <div>
+        <span class="eyebrow">Catálogo de celulares</span>
+        <h1>Busca por marca, precio y características</h1>
+        <p>Los filtros se resuelven en el navegador para mantener el proyecto estático y simple.</p>
+    </div>
+</section>
+
+<section class="filters-layout">
+    <aside class="filters-panel">
+        <h2>Filtros</h2>
+        <label>
+            Marca
+            <select id="brand-filter">
+                <option value="">Todas</option>
+            </select>
+        </label>
+        <label>
+            Precio máximo
+            <input id="price-filter" type="range" min="300" max="1500" step="50" value="1500" />
+            <span id="price-filter-value">$1500</span>
+        </label>
+        <label>
+            Buscar
+            <input id="search-filter" type="search" placeholder="Modelo, red, almacenamiento..." />
+        </label>
+        <button id="reset-catalog-filters" class="button secondary" type="button">Limpiar filtros</button>
+    </aside>
+
+    <div class="results-panel">
+        <div class="results-bar">
+            <p id="catalog-count">0 resultados</p>
+        </div>
+        <div id="catalog-grid" class="product-grid"></div>
+    </div>
+</section>

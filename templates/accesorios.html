@@ -1,0 +1,36 @@
+<section class="page-header">
+    <div>
+        <span class="eyebrow">Accesorios para celular</span>
+        <h1>Explora accesorios por tipo y presupuesto</h1>
+        <p>La lista incluye audífonos, cargadores, carcasas y otros complementos útiles.</p>
+    </div>
+</section>
+
+<section class="filters-layout">
+    <aside class="filters-panel">
+        <h2>Filtros</h2>
+        <label>
+            Categoría
+            <select id="accessory-category-filter">
+                <option value="">Todas</option>
+            </select>
+        </label>
+        <label>
+            Precio máximo
+            <input id="accessory-price-filter" type="range" min="10" max="150" step="5" value="150" />
+            <span id="accessory-price-value">$150</span>
+        </label>
+        <label>
+            Buscar
+            <input id="accessory-search-filter" type="search" placeholder="Nombre o descripción..." />
+        </label>
+        <button id="reset-accessory-filters" class="button secondary" type="button">Limpiar filtros</button>
+    </aside>
+
+    <div class="results-panel">
+        <div class="results-bar">
+            <p id="accessory-count">0 resultados</p>
+        </div>
+        <div id="accessory-grid" class="product-grid"></div>
+    </div>
+</section>
